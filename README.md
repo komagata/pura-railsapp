@@ -20,26 +20,12 @@ bin/rails db:migrate
 ```ruby
 # Gemfile
 gem "image_processing"
-gem "pura-image"
+gem "pura-image", "~> 0.2.2"
+```
 
-# config/initializers/pura_image.rb
-require "image_processing/pura"
+That's it! No initializer needed. pura-image v0.2.2+ includes a Railtie that automatically configures Active Storage to use pura-image for variant processing.
 
-module ActiveStorage
-  module Transformers
-    class PuraTransformer < ImageProcessingTransformer
-      private
-      def processor
-        ImageProcessing::Pura
-      end
-    end
-  end
-end
-
-ActiveSupport.on_load(:active_storage_blob) do
-  ActiveStorage.variant_transformer = ActiveStorage::Transformers::PuraTransformer
-end
-
+```ruby
 # app/models/user.rb
 class User < ApplicationRecord
   has_one_attached :avatar do |attachable|
@@ -47,6 +33,11 @@ class User < ApplicationRecord
   end
 end
 ```
+
+## Zero configuration
+
+- **Before (v0.1.x)**: Required manual `config/initializers/pura_image.rb`  
+- **After (v0.2.2+)**: Railtie auto-configures everything
 
 ## Supported formats
 
