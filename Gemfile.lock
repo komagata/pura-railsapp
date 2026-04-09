@@ -205,12 +205,13 @@ GEM
     psych (5.3.1)
       date
       stringio
-    puma (7.2.0)
+    puma (8.0.0)
       nio4r (~> 2.0)
     pura-bmp (0.1.0)
     pura-gif (0.1.0)
     pura-ico (0.1.0)
-    pura-image (0.1.0)
+    pura-image (0.2.3)
+      image_processing (~> 1.2)
       pura-bmp (~> 0.1)
       pura-gif (~> 0.1)
       pura-ico (~> 0.1)
@@ -378,7 +379,7 @@ DEPENDENCIES
   kamal
   propshaft
   puma (>= 5.0)
-  pura-image
+  pura-image (~> 0.2.2)
   rails (~> 8.1.3)
   rubocop-rails-omakase
   solid_cable
@@ -471,11 +472,11 @@ CHECKSUMS
   prism (1.9.0) sha256=7b530c6a9f92c24300014919c9dcbc055bf4cdf51ec30aed099b06cd6674ef85
   propshaft (1.3.1) sha256=9acc664ef67e819ffa3d95bd7ad4c3623ea799110c5f4dee67fa7e583e74c392
   psych (5.3.1) sha256=eb7a57cef10c9d70173ff74e739d843ac3b2c019a003de48447b2963d81b1974
-  puma (7.2.0) sha256=bf8ef4ab514a4e6d4554cb4326b2004eba5036ae05cf765cfe51aba9706a72a8
+  puma (8.0.0) sha256=1681050b8b60fab1d3033255ab58b6aec64cd063e43fc6f8204bcb8bf9364b88
   pura-bmp (0.1.0) sha256=dc0e9ef27c0571ca373749110689c3119ce638068b8041fffc8e779e2366b6a9
   pura-gif (0.1.0) sha256=2e49e4706a64175088966b6bd2cf0e439e4ea6f306b86303589e51fb95fe0222
   pura-ico (0.1.0) sha256=044b6aa4b3bde94ac4033cf0b74ebd22326e9020f7421c6ecd9b13494747ad7e
-  pura-image (0.1.0) sha256=8f578249c50163062d1f64410b7a5063587d32b063f31f9f3ece5c02507b4daf
+  pura-image (0.2.3) sha256=dd1421c925b6103671e74b861ba126f6b6b54cbf38533436da6b60ca24cc52ef
   pura-jpeg (0.1.0) sha256=8691e35b79ac4b6327e189a7c54961b801608afb72bba969e3a5dbf929abb516
   pura-png (0.1.0) sha256=dd6eca98f4ae97c7fd8b281c822846a4c322f4847de0dbe046b1d91e57c9ae80
   pura-tiff (0.1.0) sha256=b887b39bc2920ed957f2a12681b20fef788b38a4910ddab3899779bf9b1dd7f3
