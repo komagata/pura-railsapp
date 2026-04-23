@@ -51,4 +51,4 @@ group :development do
 end
 
 gem "image_processing"
-gem "pura-image", "~> 0.2.2"
+gem "pura-image", "~> 0.3.0"
